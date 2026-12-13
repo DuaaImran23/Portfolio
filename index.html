@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Duaa Imraan — Software Engineering Student</title>
+<meta name="description" content="Portfolio of Duaa Imraan, Software Engineering student at UET Taxila — projects in C++, MySQL, Python, data structures and software design.">
+<meta name="theme-color" content="#06090c">
+<link rel="icon" href="profile.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="nav-name">Duaa Imraan<span class="dot">.</span></div>
+    <nav class="links" id="site-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="mailto:24-SE-18@students.uettaxila.edu.pk">Get in touch</a>
+    <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-mesh" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-particles" aria-hidden="true">
+    <span style="left:8%;  --p-color:var(--teal);   --p-dur:8s;  --p-delay:0s;"></span>
+    <span style="left:22%; --p-color:var(--amber);  --p-dur:11s; --p-delay:1.5s;"></span>
+    <span style="left:38%; --p-color:var(--signal); --p-dur:9.5s; --p-delay:3s;"></span>
+    <span style="left:55%; --p-color:var(--indigo); --p-dur:10s; --p-delay:.8s;"></span>
+    <span style="left:68%; --p-color:var(--teal);   --p-dur:7.5s; --p-delay:2.2s;"></span>
+    <span style="left:80%; --p-color:var(--amber);  --p-dur:12s; --p-delay:4s;"></span>
+    <span style="left:92%; --p-color:var(--signal); --p-dur:8.5s; --p-delay:1s;"></span>
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow-line">
+        <span class="node" aria-hidden="true"></span>
+        <span class="mono">Software Engineering · UET Taxila · Open for Summer Internship</span>
+      </div>
+      <h1>I build systems that plot <em class="c-teal">routes</em>, keep <em class="c-amber">schedules</em>, and help things <em class="c-signal">grow</em>.</h1>
+      <p class="hero-sub">Duaa Imraan — a 4th-semester Software Engineering student who learns best by modelling real problems: a city's traffic graph, a student's study calendar, a plant's watering cycle. Looking for a summer internship to build on that under real-world mentorship.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="num">3.06</div>
+          <div class="label">CGPA / 4.0</div>
+        </div>
+        <div class="stat">
+          <div class="num">4th</div>
+          <div class="label">Semester, BSc SE</div>
+        </div>
+        <div class="stat">
+          <div class="num">4</div>
+          <div class="label">Shipped course projects</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 320 320">
+        <path class="hv-edge" d="M46,252 C70,190 90,170 112,122" style="stroke:var(--teal); animation-delay:.15s"/>
+        <path class="hv-edge" d="M112,122 C150,150 168,158 202,180" style="stroke:var(--teal); animation-delay:.35s"/>
+        <path class="hv-edge" d="M202,180 C228,140 248,100 268,62" style="stroke:var(--teal); animation-delay:.55s"/>
+        <path class="hv-edge" d="M46,252 C90,268 128,272 158,278" style="stroke:var(--line-strong); stroke-width:1.5; opacity:.6; animation-delay:.2s"/>
+        <path class="hv-edge" d="M158,278 C200,262 226,252 250,240" style="stroke:var(--amber); animation-delay:.5s"/>
+        <path class="hv-edge" d="M250,240 C258,190 262,150 268,62" style="stroke:var(--indigo); animation-delay:.7s"/>
+        <path class="hv-edge" d="M202,180 C222,205 234,220 250,240" style="stroke:var(--signal); stroke-dasharray:5 7; animation-delay:.65s"/>
+
+        <g class="hv-node" style="animation-delay:.05s">
+          <circle class="pulse" cx="46" cy="252" r="10" fill="none" stroke="var(--teal)" stroke-width="2"/>
+          <circle cx="46" cy="252" r="7" fill="var(--teal)"/>
+        </g>
+        <g class="hv-node" style="animation-delay:.3s">
+          <circle cx="112" cy="122" r="6" fill="var(--paper-raised)" stroke="var(--teal)" stroke-width="2.5"/>
+        </g>
+        <g class="hv-node" style="animation-delay:.5s">
+          <circle cx="202" cy="180" r="6" fill="var(--paper-raised)" stroke="var(--teal)" stroke-width="2.5"/>
+        </g>
+        <g class="hv-node" style="animation-delay:.45s">
+          <circle cx="158" cy="278" r="6" fill="var(--paper-raised)" stroke="var(--amber)" stroke-width="2.5"/>
+        </g>
+        <g class="hv-node" style="animation-delay:.65s">
+          <circle cx="250" cy="240" r="6" fill="var(--paper-raised)" stroke="var(--signal)" stroke-width="2.5"/>
+        </g>
+        <g class="hv-node" style="animation-delay:.75s">
+          <circle class="pulse" cx="268" cy="62" r="10" fill="none" stroke="var(--signal)" stroke-width="2"/>
+          <circle cx="268" cy="62" r="7" fill="var(--signal)"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2>About</h2>
+      </div>
+      <p>I'm currently in my fourth semester of a BSc in Software Engineering at UET Taxila, working through data structures, databases, operating systems and software design in parallel with hands-on coursework projects.</p>
+      <p>What I keep coming back to is systems that model something real — a road network, a rental market, a study routine — and turning that model into working software. I'm looking for a summer internship where I can do the same thing at a larger scale, with people who'll push my engineering practice further.</p>
+      <p>Outside coursework, I'm an active member of the Software Engineering Department, and a regular in workshops, peer study groups, and every group project going.</p>
+    </div>
+    <div class="reveal">
+      <div class="section-head" style="margin-bottom:20px;">
+        <h2>Education</h2>
+      </div>
+      <table class="edu-table">
+        <thead>
+          <tr>
+            <th>Level</th>
+            <th>Institution</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Semester<br><span class="mono">(BSc SE)</span></td>
+            <td>University of Engineering &amp; Technology (UET) Taxila</td>
+            <td>4th Semester, CGPA 3.06 / 4.0 — DSA, OOP, Database Systems, Software Design &amp; Architecture, Operating Systems</td>
+          </tr>
+          <tr>
+            <td>FSc<br><span class="mono">Pre-Engineering</span></td>
+            <td>The Hope Science School and College, Kamra</td>
+            <td>83% — Passed 2024</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Technical skills</h2>
+      <span class="section-tag mono">what I build with</span>
+    </div>
+    <div class="skill-groups reveal">
+      <div class="skill-group">
+        <div class="g-label">Programming</div>
+        <div class="chips">
+          <span class="chip">C</span><span class="chip">C++</span><span class="chip">Java (basics)</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="g-label">Web development</div>
+        <div class="chips">
+          <span class="chip">HTML</span><span class="chip">CSS (basics)</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="g-label">Database</div>
+        <div class="chips">
+          <span class="chip">MySQL</span><span class="chip">SQL fundamentals</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="g-label">Tools &amp; platforms</div>
+        <div class="chips">
+          <span class="chip">StarUML</span><span class="chip">VS Code</span><span class="chip">Dev-C++</span><span class="chip">Eclipse</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="g-label">Concepts</div>
+        <div class="chips">
+          <span class="chip">OOP</span><span class="chip">DSA</span><span class="chip">SDLC</span><span class="chip">Agile basics</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="g-label">Operating systems</div>
+        <div class="chips">
+          <span class="chip">Windows</span><span class="chip">Linux / Ubuntu (basics)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Student skill card: class selector (.skill-card), ID selector (#primary-skill),
+         border-radius, background-color and a hover effect -->
+    <div class="skill-card" id="primary-skill">
+      <h3>Problem Solving with Data Structures &amp; Algorithms</h3>
+      <p>The thread running through every project below — graphs, trees and shortest-path logic applied to real scenarios like city routing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Academic projects</h2>
+      <span class="section-tag mono">4 course projects</span>
+    </div>
+    <div class="projects">
+
+      <div class="project reveal">
+        <div class="project-meta">
+          <span class="p-course mono">DATABASE SYSTEMS</span>
+          <span class="p-year">2026</span>
+        </div>
+        <div>
+          <h3>Smart Study Planner System</h3>
+          <ul>
+            <li>Designed and built a planner using MySQL and Python to help students organise and track academic schedules</li>
+            <li>Implemented CRUD operations across subjects, study sessions, tasks and deadlines on a normalized relational schema</li>
+            <li>Built query-driven reporting to generate personalized study plans and progress summaries</li>
+          </ul>
+          <div class="stack-row">
+            <span class="chip">MySQL</span><span class="chip">Python</span><span class="chip">Relational design</span>
+          </div>
+        </div>
+        <figure class="project-shot">
+          <img src="images/study-planner.svg" alt="Smart Study Planner weekly schedule view with subjects and progress bar" loading="lazy" width="640" height="480">
+          <figcaption>Weekly planner view</figcaption>
+        </figure>
+      </div>
+
+      <div class="project reveal">
+        <div class="project-meta">
+          <span class="p-course mono">OBJECT-ORIENTED PROGRAMMING</span>
+          <span class="p-year"></span>
+        </div>
+        <div>
+          <h3>Online House Renting System</h3>
+          <ul>
+            <li>Built a console-based rental platform in C++, applying inheritance, encapsulation and polymorphism</li>
+            <li>Modelled Property, Tenant, Landlord and Booking as well-structured classes with defined relationships</li>
+            <li>Added file handling for persistent storage of listings, tenant records and rental agreements</li>
+          </ul>
+          <div class="stack-row">
+            <span class="chip">C++</span><span class="chip">OOP design</span><span class="chip">File I/O</span>
+          </div>
+        </div>
+        <figure class="project-shot">
+          <img src="images/house-renting.svg" alt="Console menu of the Online House Renting System next to its class diagram" loading="lazy" width="640" height="480">
+          <figcaption>Console menu and class design</figcaption>
+        </figure>
+      </div>
+
+      <div class="project reveal">
+        <div class="project-meta">
+          <span class="p-course mono">DATA STRUCTURES &amp; ALGORITHMS</span>
+          <span class="p-year"></span>
+        </div>
+        <div>
+          <h3>Traffic Navigation System</h3>
+          <ul>
+            <li>Modelled city road networks and intersections using graph-based data structures</li>
+            <li>Applied Dijkstra's shortest path algorithm to compute optimal routes between nodes</li>
+            <li>Simulated real-world conditions with weighted edges for distance and congestion</li>
+          </ul>
+          <div class="stack-row">
+            <span class="chip">Graphs</span><span class="chip">Dijkstra's algorithm</span><span class="chip">C++</span>
+          </div>
+        </div>
+        <figure class="project-shot">
+          <img src="images/traffic-navigation.svg" alt="Road network graph with the Dijkstra shortest path highlighted from A to H" loading="lazy" width="640" height="480">
+          <figcaption>Dijkstra shortest path on the road graph</figcaption>
+        </figure>
+      </div>
+
+      <div class="project reveal">
+        <div class="project-meta">
+          <span class="p-course mono">SOFTWARE DESIGN &amp; ARCHITECTURE</span>
+          <span class="p-year">2026</span>
+        </div>
+        <div>
+          <h3>Smart Plant Care System</h3>
+          <ul>
+            <li>Designed around modularity, separation of concerns and layered architecture</li>
+            <li>Developed use case, class and sequence diagrams to model requirements and interactions</li>
+            <li>Built the working desktop app: plant dashboard, sensor readings, care schedule, fertilizer, pest and sunlight tracking, alerts and care tips</li>
+            <li>Added separate user and admin views (login, user management, system statistics, broadcast notifications) and used the Decorator pattern for fertilizer reminders, disease alerts and growth tracking</li>
+          </ul>
+          <div class="stack-row">
+            <span class="chip">JavaFX</span><span class="chip">StarUML</span><span class="chip">Layered architecture</span><span class="chip">Decorator pattern</span>
+          </div>
+        </div>
+        <figure class="project-shot">
+          <a href="images/plantcare/01-dashboard.png" class="js-open-gallery" data-target="images/plantcare/01-dashboard.png" aria-label="Open the Smart Plant Care screenshot gallery">
+            <img src="images/plantcare/thumbs/01-dashboard.webp" alt="Smart Plant Care dashboard showing plant counts, health summary and a conditions table" loading="lazy" width="640" height="367">
+          </a>
+          <figcaption>Dashboard — <a href="#gallery">see all 20 screenshots</a></figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Smart Plant Care in action</h2>
+      <span class="section-tag mono">20 screenshots</span>
+    </div>
+    <p class="gallery-intro reveal">Screens from the running application, covering the user dashboard, plant management, sensors, care tasks and the admin panel. Click any picture to enlarge it.</p>
+    <div class="gallery-filters reveal" role="group" aria-label="Filter screenshots">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="user" aria-pressed="false">User app</button>
+      <button type="button" class="filter-btn" data-filter="admin" aria-pressed="false">Admin panel</button>
+      <button type="button" class="filter-btn" data-filter="dialogs" aria-pressed="false">Dialogs</button>
+    </div>
+    <ul class="gallery-grid reveal">
+        <li>
+          <a class="shot" href="images/plantcare/01-dashboard.png" data-caption="Dashboard — plant counts, health summary and conditions overview" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/01-dashboard.webp" alt="Dashboard — plant counts, health summary and conditions overview" loading="lazy"></span>
+            <span class="shot-name">Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/02-my-plants.png" data-caption="My Plants — collection with status badges and quick actions" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/02-my-plants.webp" alt="My Plants — collection with status badges and quick actions" loading="lazy"></span>
+            <span class="shot-name">My Plants</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/07-add-plant.png" data-caption="Add Plant — name, type and location form" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/07-add-plant.webp" alt="Add Plant — name, type and location form" loading="lazy"></span>
+            <span class="shot-name">Add Plant</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/08-sensors.png" data-caption="Sensors — live readings for every plant" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/08-sensors.webp" alt="Sensors — live readings for every plant" loading="lazy"></span>
+            <span class="shot-name">Sensors</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/09-sensors-updated.png" data-caption="Sensors — readings after a simulated sensor update" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/09-sensors-updated.webp" alt="Sensors — readings after a simulated sensor update" loading="lazy"></span>
+            <span class="shot-name">Sensors (updated)</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/10-schedule.png" data-caption="Schedule — upcoming care tasks generated from plant conditions" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/10-schedule.webp" alt="Schedule — upcoming care tasks generated from plant conditions" loading="lazy"></span>
+            <span class="shot-name">Schedule</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/11-fertilizer.png" data-caption="Fertilizer — track levels and apply fertilizer" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/11-fertilizer.webp" alt="Fertilizer — track levels and apply fertilizer" loading="lazy"></span>
+            <span class="shot-name">Fertilizer</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/12-pest-control.png" data-caption="Pest Control — pest status per plant, mark as treated" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/12-pest-control.webp" alt="Pest Control — pest status per plant, mark as treated" loading="lazy"></span>
+            <span class="shot-name">Pest Control</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/13-sunlight.png" data-caption="Sunlight — actual exposure hours per plant" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/13-sunlight.webp" alt="Sunlight — actual exposure hours per plant" loading="lazy"></span>
+            <span class="shot-name">Sunlight</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/14-alerts.png" data-caption="Alerts — recent notifications with dismiss" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/14-alerts.webp" alt="Alerts — recent notifications with dismiss" loading="lazy"></span>
+            <span class="shot-name">Alerts</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/15-care-tips.png" data-caption="Care Tips — advice cards for healthy plants" data-group="user">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/15-care-tips.webp" alt="Care Tips — advice cards for healthy plants" loading="lazy"></span>
+            <span class="shot-name">Care Tips</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/16-login.png" data-caption="Login — sign in as a user or as an admin" data-group="user admin">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/16-login.webp" alt="Login — sign in as a user or as an admin" loading="lazy"></span>
+            <span class="shot-name">Login</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/03-details-overview.png" data-caption="Plant details — overview of status, moisture and temperature" data-group="dialogs">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/03-details-overview.webp" alt="Plant details — overview of status, moisture and temperature" loading="lazy"></span>
+            <span class="shot-name">Plant details: overview</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/04-details-actions.png" data-caption="Plant details — actions tab with Water Now" data-group="dialogs">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/04-details-actions.webp" alt="Plant details — actions tab with Water Now" loading="lazy"></span>
+            <span class="shot-name">Plant details: actions</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/05-details-decorators.png" data-caption="Plant details — decorator output: fertilizer, disease and growth" data-group="dialogs">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/05-details-decorators.webp" alt="Plant details — decorator output: fertilizer, disease and growth" loading="lazy"></span>
+            <span class="shot-name">Plant details: decorators</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/06-edit-plant.png" data-caption="Edit Plant — rename, move location and change type" data-group="dialogs">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/06-edit-plant.webp" alt="Edit Plant — rename, move location and change type" loading="lazy"></span>
+            <span class="shot-name">Edit plant</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/17-admin-stats.png" data-caption="Admin — system statistics and plant health distribution" data-group="admin">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/17-admin-stats.webp" alt="Admin — system statistics and plant health distribution" loading="lazy"></span>
+            <span class="shot-name">System statistics</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/18-admin-users.png" data-caption="Admin — manage users and add new accounts" data-group="admin">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/18-admin-users.webp" alt="Admin — manage users and add new accounts" loading="lazy"></span>
+            <span class="shot-name">Manage users</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/19-admin-plants.png" data-caption="Admin — all users' plants and their conditions" data-group="admin">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/19-admin-plants.webp" alt="Admin — all users' plants and their conditions" loading="lazy"></span>
+            <span class="shot-name">All plants</span>
+          </a>
+        </li>
+        <li>
+          <a class="shot" href="images/plantcare/20-admin-notifications.png" data-caption="Admin — system alerts and broadcast notifications" data-group="admin">
+            <span class="shot-frame"><img src="images/plantcare/thumbs/20-admin-notifications.webp" alt="Admin — system alerts and broadcast notifications" loading="lazy"></span>
+            <span class="shot-name">Notifications</span>
+          </a>
+        </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap trio reveal">
+    <div>
+      <h3>Co-curricular</h3>
+      <ul>
+        <li>Active student member, Software Engineering Department, UET Taxila (2024)</li>
+        <li>Regular in departmental sessions, workshops and peer study groups</li>
+        <li>Collaborative team member across every group project in 4 semesters</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Soft skills</h3>
+      <ul>
+        <li>Problem solving</li>
+        <li>Team collaboration</li>
+        <li>Time management</li>
+        <li>Quick learner</li>
+        <li>Communication</li>
+        <li>Adaptability</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Languages</h3>
+      <div class="lang-row"><span>Urdu</span><span>Native</span></div>
+      <div class="lang-row"><span>English</span><span>Professional</span></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap reveal">
+    <h2>Let's talk about the summer.</h2>
+    <p class="lead">I'm looking for a summer internship where I can put these projects to work on something real. Reach out — I reply quickly.</p>
+    <div class="contact-list">
+      <a href="mailto:24-SE-18@students.uettaxila.edu.pk">24-SE-18@students.uettaxila.edu.pk</a>
+      <a href="tel:+923305542801">+92 330 5542801</a>
+      <span>Kamra Cantt, Pakistan</span>
+    </div>
+    <div class="fine">
+      <span>Duaa Imraan — B.Sc. Software Engineering, UET Taxila</span>
+      <span>Updated 2026</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+  <button type="button" class="lb-btn lb-close" aria-label="Close viewer">&times;</button>
+  <button type="button" class="lb-btn lb-nav lb-prev" aria-label="Previous screenshot">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lb-img" alt="">
+    <figcaption><span id="lb-caption"></span><span id="lb-count" class="mono"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-btn lb-nav lb-next" aria-label="Next screenshot">&#8250;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
